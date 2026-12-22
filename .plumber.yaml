@@ -12,6 +12,7 @@ github:
   controls:
     githubActionMustComeFromAuthorizedSources:
       trustedGithubActions:
+        - googleapis/release-please-action
         - getplumber/*
         - docker/build-push-action
         - docker/login-action
