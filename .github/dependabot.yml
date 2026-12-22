@@ -16,7 +16,7 @@ updates:
     schedule:
       interval: weekly
     commit-message:
-      prefix: "fix"
+      prefix: "feat"
     groups:
       docker:
         patterns: ["*"]
