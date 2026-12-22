@@ -1,4 +1,4 @@
-FROM swift:6.3.2-jammy as build
+FROM swift:6.4.4-jammy as build
 
 ENV DEBIAN_FRONTEND=noninteractive
 RUN <<-SHELL /bin/bash -eo pipefail
