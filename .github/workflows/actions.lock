@@ -8,11 +8,12 @@ workflows:
         - 'getplumber/plumber@v0.7.39'
     '.github/workflows/release.yml':
         - 'actions/checkout@v7'
+        - 'actions/download-artifact@v8'
+        - 'actions/upload-artifact@v7'
         - 'docker/build-push-action@v7'
         - 'docker/login-action@v4'
         - 'docker/metadata-action@v6'
         - 'docker/setup-buildx-action@v4'
-        - 'docker/setup-qemu-action@v4'
         - 'googleapis/release-please-action@v5.0.4'
 dependencies:
     'actions/checkout@v7':
@@ -25,8 +26,18 @@ dependencies:
         commit: 'sha1-3d3c42e5aac5ba805825da76410c181273ba90b1'
         owner_id: 44036562
         repo_id: 197814629
+    'actions/download-artifact@v8':
+        ref: 'v8'
+        commit: 'sha1-9000827ccba6bdab643e8b6fd33ac0654aef8333'
+        owner_id: 44036562
+        repo_id: 192626254
     'actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9':
         ref: 'v7.0.2'
+        commit: 'sha1-cf430e030ddbb5b0abf93d22962f4752f3646cd9'
+        owner_id: 44036562
+        repo_id: 192625955
+    'actions/upload-artifact@v7':
+        ref: 'v7'
         commit: 'sha1-cf430e030ddbb5b0abf93d22962f4752f3646cd9'
         owner_id: 44036562
         repo_id: 192625955
@@ -50,11 +61,6 @@ dependencies:
         commit: 'sha1-f87e5991a6d7451dcb8d9637bfbc97413f497069'
         owner_id: 5429470
         repo_id: 288485773
-    'docker/setup-qemu-action@v4':
-        ref: 'v4'
-        commit: 'sha1-99012661954931238ded8c8b007157a8430204e1'
-        owner_id: 5429470
-        repo_id: 288487894
     'getplumber/plumber@v0.7.39':
         ref: 'v0.7.39'
         commit: 'sha1-09facb2dc36d715eaa31dc0a4a97008cde99cf5e'

@@ -18,6 +18,5 @@ github:
         - docker/login-action
         - docker/metadata-action
         - docker/setup-buildx-action
-        - docker/setup-qemu-action
       includePlumberDefaults: false
       minimumStars: 0
