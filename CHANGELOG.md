@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.0.12](https://github.com/open-meteo/docker-container-build/compare/0.0.11...0.0.12) (2026-12-22)
+
+
+### Bug Fixes
+
+* build error ([9f8a56b](https://github.com/open-meteo/docker-container-build/commit/9f8a56b11d2e82c2a0bea485d75d9c4d4ce683f3))
+
 ## [0.0.11](https://github.com/open-meteo/docker-container-build/compare/0.0.10...0.0.11) (2026-12-22)
 
 
